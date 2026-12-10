@@ -1,19 +1,18 @@
-# Nitish Pandey
+# <img src="./assets/profile-header.svg" alt="Nitish Kumar Pandey — AI and data engineering in Berlin" width="100%">
 
-**AI Engineering Intern at Xsolla · Berlin, Germany**
+[**Portfolio ↗**](https://www.nitishkpandey.dev/)　·　[**LinkedIn ↗**](https://www.linkedin.com/in/nitishkpandey/)　·　[**Email me**](mailto:pandeyknitish@gmail.com)
 
-I build AI systems that help people make decisions from messy data. At Xsolla, I work on a practical version of that problem: turning payment providers’ reporting documentation into reconciliation mappings that engineers can check against the source.
+I’m **Nitish**, an **AI Engineering Intern at Xsolla** with 4+ years of experience across applied AI and data engineering. I’m open to full-time AI Engineer and Data Engineer roles in Berlin and across Germany.
 
-I have 4+ years of experience across data engineering and applied AI. At Mercanis, I built retrieval systems and agent workflows for procurement. At Accenture, I built data pipelines that processed more than a million records.
+## Featured project
 
-**Open to full-time AI Engineer and Data Engineer roles in Berlin and across Germany.**
-[Portfolio](https://www.nitishkpandey.dev/) · [LinkedIn](https://www.linkedin.com/in/nitishkpandey/) · [Email](mailto:pandeyknitish@gmail.com)
+### [SupplierMind ↗](https://github.com/nitishkpandey/SupplierMind)
 
-## Selected projects
+> **What makes a supplier worth shortlisting?** A buyer needs to see which requirements the supplier meets and the evidence behind each decision.
 
-### [SupplierMind](https://github.com/nitishkpandey/SupplierMind)
+I built SupplierMind around that review process for my MSc thesis. Its agents discover suppliers, check the sourcing constraints, and rank candidates with supporting evidence. The buyer reviews the shortlist and decides whom to approve.
 
-How do you go from a sourcing brief to a shortlist a buyer can defend? SupplierMind discovers candidate suppliers, checks them against the buyer’s constraints, and ranks them with supporting evidence. The buyer reviews the shortlist before approval. This project grew out of my MSc thesis work on multi-agent supplier discovery.
+## More projects
 
 | Project | What it does |
 | --- | --- |
@@ -21,7 +20,13 @@ How do you go from a sourcing brief to a shortlist a buyer can defend? SupplierM
 | [ProcureSignal](https://github.com/nitishkpandey/procuresignal) | Scores procurement signals using rules, then uses a language model to add context. |
 | [Eurostat Energy AI Platform](https://github.com/nitishkpandey/Eurostat-Energy-AI-Platform) | Turns Eurostat energy data into forecasts and makes it available through APIs and a retrieval-based question-answering service. |
 
-## Engineering stack
+## Engineering experience
+
+- **Xsolla** · I turn payment providers’ reporting documentation into reconciliation mappings that engineers can check against the original source.
+- **Mercanis** · I built retrieval systems and agent workflows for procurement teams.
+- **Accenture** · I built data pipelines that processed more than a million records.
+
+## What I build with
 
 | Area | Tools I use |
 | --- | --- |

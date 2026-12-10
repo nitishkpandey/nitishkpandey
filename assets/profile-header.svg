@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title description">
+  <title id="title">Nitish Kumar Pandey</title>
+  <desc id="description">AI and data engineering in Berlin. Separate signal paths converge into one on a dark blue field.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#41536a"/></pattern>
+  </defs>
+  <rect width="1000" height="226" rx="14" fill="#111f32"/>
+  <rect x="666" width="334" height="226" fill="url(#grid)"/>
+  <g fill="none" stroke-width="3">
+    <path d="M672 48h49c55 0 47 65 110 65h154" stroke="#78d8cd"/>
+    <path d="M674 113h311" stroke="#99b8ef"/>
+    <path d="M672 178h49c55 0 47-65 110-65" stroke="#dfa16f"/>
+  </g>
+  <g fill="#111f32" stroke-width="3">
+    <circle cx="672" cy="48" r="6" stroke="#78d8cd"/><circle cx="672" cy="113" r="6" stroke="#99b8ef"/><circle cx="672" cy="178" r="6" stroke="#dfa16f"/><circle cx="841" cy="113" r="9" stroke="#f4f4ec"/>
+  </g>
+  <text x="42" y="62" fill="#84ded1" font-family="monospace" font-size="16" letter-spacing="3">BERLIN, GERMANY</text>
+  <text x="39" y="134" fill="#faf6ee" font-family="Georgia,serif" font-size="60">Nitish Kumar Pandey</text>
+  <text x="43" y="182" fill="#c6d3e2" font-family="Arial,sans-serif" font-size="24">AI &amp; data engineering</text>
+</svg>
