@@ -34,5 +34,3 @@ I built SupplierMind around that review process for my MSc thesis. Its agents di
 | Backend services | Python, FastAPI, Pydantic, PostgreSQL |
 | Data pipelines | SQL, Azure Data Factory, Databricks, Airflow, dbt |
 | Deployment | Docker, Kubernetes, GitHub Actions |
-
-I’m completing an MSc in Data Science, AI and Digital Business. Outside work, I enjoy running and took part in a Berlin 5K in 2025.
